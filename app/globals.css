@@ -1,24 +1,40 @@
 @import "tailwindcss";
 
 @theme inline {
+  --font-sans: var(--font-poppins), sans-serif;
 }
 
 @theme static {
-  --color-primary: "#FF6900";
-  --color-background: "#ffffff";
-  --color-border: "#E5E5E5";
-  --color-secondary-text: "#737373";
-  --color-primary-text: "#171717";
-  --color-surface: "#F5F5F7";
-  --color-success: "#16A34A";
-  --color-error: "#DC2626";
-  --color-warning: "#F59E0B";
-  --color-info: "#2563EB";
+  --color-primary: #ff6900;
+  --color-background: #ffffff;
+  --color-border: #e5e5e5;
+  --color-secondary-text: #737373;
+  --color-primary-text: #171717;
+  --color-surface: #f5f5f7;
+  --color-success: #16a34a;
+  --color-error: #dc2626;
+  --color-warning: #f59e0b;
+  --color-info: #2563eb;
 }
 
 @layer components {
+  .flex-center {
+    @apply justify-center items-center flex;
+  }
+  .btn {
+    @apply border hover:shadow-xl whitespace-nowrap rounded-xl font-semibold cursor-pointer focus:outline-none transition-all duration-300 ease-in-out items-center flex justify-center gap-x-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
 }
 
 .no-scroll {
   overflow: hidden;
+}
+
+.show {
+  transform: translateY(0);
+  visibility: visible;
+}
+.hide {
+  transform: translateY(-100%);
+  visibility: hidden;
 }

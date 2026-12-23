@@ -1,5 +1,14 @@
 import { Product } from "./types";
 
+export const pageNavLinks = [
+  "home",
+  "shop",
+  "categories",
+  "deals",
+  "about",
+  "contact",
+];
+
 export const products: Product[] = [
   {
     id: "prod-001",
