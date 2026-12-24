@@ -8,7 +8,7 @@ function Logo() {
       <Image
         src={logo}
         height="40"
-        quality={100}
+        // quality={100}
         width="40"
         alt="Shoply logo"
       />

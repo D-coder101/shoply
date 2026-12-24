@@ -1,4 +1,51 @@
 import { Product } from "./types";
+import bag from "@/public/images/products/bag.png";
+import headphone from "@/public/images/products/headphone.png";
+import shoe from "@/public/images/products/shoe.png";
+import watch from "@/public/images/products/watch.png";
+
+export const bannerSlidesData = [
+  {
+    tag: "New season",
+    btnText: "Shop Now",
+    text1: "Premium quality. Unbeatable prices.",
+    text2: "Shop smarter, live better.",
+    styledText: "Style",
+    title1: "Elevate Your",
+    title2: "Today",
+    img: shoe,
+  },
+  {
+    tag: "Save 13%",
+    btnText: "View Deal",
+    text1: "Apple Watch Series 10",
+    text2: "designed to keep you connected.",
+    styledText: "Faster.",
+    title1: "Smarter.",
+    title2: "More powerful.",
+    img: watch,
+  },
+  {
+    tag: "Best seller",
+    btnText: "Shop Audio",
+    text1: "Sony WH-1000XM5",
+    text2: "headphones for work, travel and play",
+    styledText: "Up",
+    title1: "Turn It",
+    title2: "",
+    img: headphone,
+  },
+  {
+    tag: "Everyday essentials",
+    btnText: "Shop Bags",
+    text1: "Free shipping on orders over N100k.",
+    text2: "Easy returns within 7 days.",
+    styledText: "More,",
+    title1: "Carry",
+    title2: "Easily",
+    img: bag,
+  },
+];
 
 export const pageNavLinks = [
   "home",
@@ -8,6 +55,8 @@ export const pageNavLinks = [
   "about",
   "contact",
 ];
+
+export const bannerData = [{ tag: "New season", imgSrc: bag }];
 
 export const products: Product[] = [
   {
