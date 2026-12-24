@@ -1,8 +1,9 @@
 import Image from "next/image";
+import { IoIosArrowRoundForward } from "react-icons/io";
+
+import { bannerSlidesData } from "@/lib/placeholder-data";
 import Carousel from "./carousel";
 import Button from "../button";
-import { ArrowLongRightIcon } from "@heroicons/react/24/outline";
-import { bannerSlidesData } from "@/lib/placeholder-data";
 
 function ProductBannerCarousel() {
   return (
@@ -31,7 +32,8 @@ function ProductBannerCarousel() {
               </div>
 
               <Button className="rounded-full w-fit" size={"md"}>
-                {btnText} <ArrowLongRightIcon className="text-white w-6 h-6 " />
+                {btnText}
+                <IoIosArrowRoundForward className="text-white size-8" />
               </Button>
             </div>
             {/*images */}

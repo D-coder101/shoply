@@ -9,6 +9,15 @@ import chair from "@/public/images/categories/chair.png";
 import perfume from "@/public/images/categories/perfume.png";
 import shirt from "@/public/images/categories/shirt.png";
 import wristwatch from "@/public/images/categories/watch.png";
+import { FiFacebook, FiInstagram, FiYoutube } from "react-icons/fi";
+import { FaXTwitter } from "react-icons/fa6";
+
+export const socials = [
+  { icon: FiFacebook, link: "/" },
+  { icon: FiYoutube, link: "/" },
+  { icon: FiInstagram, link: "/" },
+  { icon: FaXTwitter, link: "/" },
+];
 
 export const bannerSlidesData = [
   {

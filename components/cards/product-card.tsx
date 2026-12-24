@@ -1,15 +1,21 @@
 "use client";
+
 import Image from "next/image";
-import { HeartIcon as HeartOutlineIcon } from "@heroicons/react/24/outline";
-import { HeartIcon as HeartSolidIcon } from "@heroicons/react/24/solid";
-import { StarIcon } from "@heroicons/react/16/solid";
+import { VscHeart, VscHeartFilled } from "react-icons/vsc";
 
 import Button from "../button";
 import { Product } from "@/lib/types";
 import { useState } from "react";
 import { formatCurrency } from "@/lib/utils";
+import { MdAddShoppingCart } from "react-icons/md";
 
-function ProductCard({ product }: { product: Product }) {
+function ProductCard({
+  product,
+  showCartBtn,
+}: {
+  product: Product;
+  showCartBtn?: boolean;
+}) {
   const [isLiked, setIsLiked] = useState(false);
 
   const handleLike = () => setIsLiked((curr) => !curr);
@@ -35,9 +41,9 @@ function ProductCard({ product }: { product: Product }) {
           className="cursor-pointer absolute right-2 top-2"
         >
           {!isLiked ? (
-            <HeartOutlineIcon className="size-6 text-secondary-text" />
+            <VscHeart className="size-6 text-secondary-text" />
           ) : (
-            <HeartSolidIcon className="size-6 text-red-500" />
+            <VscHeartFilled className="size-6 text-red-500" />
           )}
         </span>
       </div>
@@ -51,14 +57,16 @@ function ProductCard({ product }: { product: Product }) {
         </div>
         {/*ratings */}
         <p className=" flex items-center font-medium gap-1 text-sm">
-          <span>
-            <StarIcon className="size-4 text-yellow-400" />
-          </span>{" "}
+          <span>{/* <StarIcon className="size-4 text-yellow-400" /> */}</span>{" "}
           {rating} <span className="text-secondary-text">({reviewCount})</span>
         </p>
       </div>
       {/*add to cart btn*/}
-      <Button className="w-full">Add to Cart</Button>
+      {showCartBtn && (
+        <Button className="w-full">
+          Add to Cart <MdAddShoppingCart size={20} />
+        </Button>
+      )}
     </li>
   );
 }

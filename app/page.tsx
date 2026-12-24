@@ -1,10 +1,9 @@
 import Image from "next/image";
+import Link from "next/link";
 
 import ProductBannerCarousel from "@/components/home/product-banner-carousel";
 import Section from "@/components/layout/section";
-import headphone from "@/public/images/products/headphone.png";
 import { categories, products } from "@/lib/placeholder-data";
-import Link from "next/link";
 import ProductCard from "@/components/cards/product-card";
 
 export default function Page() {
@@ -43,7 +42,7 @@ export default function Page() {
       {/*best sellers */}
       <Section title="Best sellers">
         <ul className="grid gap-5 md:gap-10 grid-cols-[repeat(auto-fit,minmax(150,1fr))] lg:grid-cols-[repeat(auto-fit,minmax(230,1fr))]">
-          {products.map((product, i) => (
+          {products.slice(0, 4).map((product, i) => (
             <ProductCard product={product} key={i} />
           ))}
         </ul>

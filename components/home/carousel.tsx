@@ -1,7 +1,7 @@
 "use client";
 
-import { ChevronLeftIcon, ChevronRightIcon } from "@heroicons/react/24/outline";
 import { useCallback, useEffect, useState } from "react";
+import { IoIosArrowBack } from "react-icons/io";
 
 interface ICarousel {
   children: React.ReactNode[];
@@ -48,13 +48,13 @@ function Carousel({
         className="p-2 top-1/2 hover:bg-primary hover:text-white absolute -translate-y-full left-3 cursor-pointer rounded-full shadow bg-white/80 text-gray-800 focus:outline-none opacity-0 group-hover:opacity-100 duration-200 ease-in-out"
         onClick={prev}
       >
-        <ChevronLeftIcon className="size-6" />
+        <IoIosArrowBack className="size-6" />
       </button>
       <button
         className="p-2 top-1/2 hover:bg-primary hover:text-white absolute -translate-y-full  right-3 cursor-pointer rounded-full shadow bg-white/80 text-gray-800 focus:outline-none opacity-0 group-hover:opacity-100 duration-200 ease-in-out"
         onClick={next}
       >
-        <ChevronRightIcon className="size-6" />
+        <IoIosArrowBack className="size-6 rotate-180" />
       </button>
 
       {/*indicators */}
