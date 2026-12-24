@@ -24,6 +24,13 @@
   .btn {
     @apply border hover:shadow-xl whitespace-nowrap rounded-xl font-semibold cursor-pointer focus:outline-none transition-all duration-300 ease-in-out items-center flex justify-center gap-x-2 disabled:cursor-not-allowed disabled:opacity-50;
   }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
 }
 
 .no-scroll {

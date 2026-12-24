@@ -7,7 +7,7 @@ export interface Product {
   originalPrice?: number;
   category: string;
   brand: string;
-  images: string[];
+  image: string;
   rating: number;
   reviewCount: number;
   stock: number;

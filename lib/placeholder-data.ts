@@ -1,8 +1,14 @@
 import { Product } from "./types";
 import bag from "@/public/images/products/bag.png";
 import headphone from "@/public/images/products/headphone.png";
+import headphone2 from "@/public/images/categories/headphone.png";
 import shoe from "@/public/images/products/shoe.png";
 import watch from "@/public/images/products/watch.png";
+import ball from "@/public/images/categories/ball.png";
+import chair from "@/public/images/categories/chair.png";
+import perfume from "@/public/images/categories/perfume.png";
+import shirt from "@/public/images/categories/shirt.png";
+import wristwatch from "@/public/images/categories/watch.png";
 
 export const bannerSlidesData = [
   {
@@ -56,6 +62,15 @@ export const pageNavLinks = [
   "contact",
 ];
 
+export const categories = [
+  { name: "electronics", imgSrc: headphone2 },
+  { name: "fashion", imgSrc: shirt },
+  { name: "home & living", imgSrc: chair },
+  { name: "beauty", imgSrc: perfume },
+  { name: "sports", imgSrc: ball },
+  { name: "accessories", imgSrc: wristwatch },
+];
+
 export const bannerData = [{ tag: "New season", imgSrc: bag }];
 
 export const products: Product[] = [
@@ -67,7 +82,7 @@ export const products: Product[] = [
     price: 320000,
     category: "electronics",
     brand: "Apple",
-    images: ["/images/products/airpods-pro-2.webp"],
+    image: "/images/products/airpod.png",
     rating: 4.8,
     reviewCount: 1200,
     stock: 35,
@@ -87,7 +102,7 @@ export const products: Product[] = [
     price: 250000,
     category: "fashion",
     brand: "Nike",
-    images: ["/images/products/nike-air-force-1.webp"],
+    image: "/images/products/shoe.png",
     rating: 4.7,
     reviewCount: 980,
     stock: 20,
@@ -108,7 +123,7 @@ export const products: Product[] = [
     originalPrice: 620000,
     category: "electronics",
     brand: "Apple",
-    images: ["/images/products/apple-watch-series-10.webp"],
+    image: "/images/products/watch.png",
     rating: 4.8,
     reviewCount: 760,
     stock: 15,
@@ -128,7 +143,7 @@ export const products: Product[] = [
     price: 75000,
     category: "accessories",
     brand: "Nike",
-    images: ["/images/products/nike-backpack.webp"],
+    image: "/images/products/bag.png",
     rating: 4.6,
     reviewCount: 420,
     stock: 40,
@@ -148,7 +163,7 @@ export const products: Product[] = [
     price: 480000,
     category: "electronics",
     brand: "Sony",
-    images: ["/images/products/sony-wh-1000xm5.webp"],
+    image: "/images/products/headphone.png",
     rating: 4.7,
     reviewCount: 820,
     stock: 12,
@@ -168,7 +183,7 @@ export const products: Product[] = [
     price: 620000,
     category: "electronics",
     brand: "Sony",
-    images: ["/images/products/ps5-slim.webp"],
+    image: "/images/products/ps5.png",
     rating: 4.8,
     reviewCount: 540,
     stock: 8,
@@ -188,7 +203,7 @@ export const products: Product[] = [
     price: 1250000,
     category: "electronics",
     brand: "Apple",
-    images: ["/images/products/iphone-16.webp"],
+    image: "/images/products/iphone.png",
     rating: 4.8,
     reviewCount: 1100,
     stock: 10,
@@ -208,7 +223,7 @@ export const products: Product[] = [
     price: 220000,
     category: "electronics",
     brand: "JBL",
-    images: ["/images/products/jbl-flip-6.webp"],
+    image: "/images/products/speaker.png",
     rating: 4.7,
     reviewCount: 310,
     stock: 25,

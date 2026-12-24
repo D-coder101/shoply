@@ -1,0 +1,29 @@
+import { ArrowRightIcon } from "@heroicons/react/24/outline";
+import Link from "next/link";
+
+interface ISection {
+  title: string;
+  children: React.ReactNode;
+}
+
+function Section({ children, title }: ISection) {
+  return (
+    <section className="py-10 grid gap-5">
+      {/* header */}
+      <div className="flex items-center justify-between">
+        <p className="text-2xl font-bold">{title}</p>
+        <Link
+          href="/"
+          className="font-semibold text-blue-600 hover:text-blue-800 group flex items-center gap-2"
+        >
+          View all{" "}
+          <ArrowRightIcon className="size-5 group-hover:-translate-x-1 duration-300 ease-in-out" />
+        </Link>
+      </div>
+      {/*content */}
+      {children}
+    </section>
+  );
+}
+
+export default Section;

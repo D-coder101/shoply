@@ -6,7 +6,7 @@ import Search from "../home/search";
 
 function Header() {
   return (
-    <header className="z-10 px-4 lg:px-8 py-2.5 shadow top-0 sticky">
+    <header className="z-10 px-4 lg:px-8 py-2.5 shadow top-0 sticky bg-white">
       <div className="max-w-7xl mx-auto space-y-2">
         {/*section1 */}
         <div className="flex justify-between items-center">
