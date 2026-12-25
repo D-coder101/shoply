@@ -62,13 +62,45 @@ export const bannerSlidesData = [
   },
 ];
 
+export const filters = [
+  {
+    title: "category",
+    filterTypes: [
+      { name: "electronics", count: 52 },
+      { name: "fashion", count: 48 },
+      { name: "home & living", count: 36 },
+      { name: "beauty", count: 24 },
+      { name: "sports", count: 20 },
+      { name: "accessories", count: 18 },
+    ],
+  },
+  {
+    title: "price range",
+    filterTypes: [
+      { name: "N0 - N50k", count: null },
+      { name: "N50k - N100k", count: null },
+      { name: "N100k - N200k", count: null },
+      { name: "N200k+", count: null },
+    ],
+  },
+  {
+    title: "brand",
+    filterTypes: [
+      { name: "nike", count: 32 },
+      { name: "apple", count: 28 },
+      { name: "samsung", count: 20 },
+      { name: "others", count: 40 },
+    ],
+  },
+];
+
 export const pageNavLinks = [
-  "home",
-  "shop",
-  "categories",
-  "deals",
-  "about",
-  "contact",
+  { label: "home", path: "/" },
+  { label: "shop", path: "/shop" },
+  { label: "categories", path: "/categories" },
+  { label: "deals", path: "/deals" },
+  { label: "about", path: "/about" },
+  { label: "contact", path: "/contact" },
 ];
 
 export const categories = [

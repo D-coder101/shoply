@@ -8,6 +8,7 @@ import { Product } from "@/lib/types";
 import { useState } from "react";
 import { formatCurrency } from "@/lib/utils";
 import { MdAddShoppingCart } from "react-icons/md";
+import { FaStar } from "react-icons/fa6";
 
 function ProductCard({
   product,
@@ -51,14 +52,16 @@ function ProductCard({
       <div className="space-y-1">
         <div>
           {/*name */}
-          <p className="font-semibold text-lg line-clamp-1">{name}</p>
+          <p className="font-medium line-clamp-1">{name}</p>
           {/*price */}
-          <p className="font-medium">{formatCurrency(price)}</p>
+          <p className="font-semibold text-lg">{formatCurrency(price)}</p>
         </div>
         {/*ratings */}
-        <p className=" flex items-center font-medium gap-1 text-sm">
-          <span>{/* <StarIcon className="size-4 text-yellow-400" /> */}</span>{" "}
-          {rating} <span className="text-secondary-text">({reviewCount})</span>
+        <p className=" flex items-center text-secondary-text font-medium gap-1 text-sm">
+          <span>
+            <FaStar className="size-4 text-yellow-400" />
+          </span>{" "}
+          {rating} <span>({reviewCount})</span>
         </p>
       </div>
       {/*add to cart btn*/}

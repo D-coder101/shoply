@@ -42,13 +42,13 @@ function Footer() {
           </div>
           {/*links */}
           <ul className="flex flex-col gap-5 items-center">
-            {pageNavLinks.map((link) => (
-              <li key={link}>
+            {pageNavLinks.map(({ label, path }) => (
+              <li key={label}>
                 <Link
-                  href="/"
+                  href={`${path}`}
                   className="capitalize hover:text-primary transition-colors"
                 >
-                  {link}
+                  {label}
                 </Link>
               </li>
             ))}
