@@ -1,7 +1,9 @@
 export function formatCurrency(value: number) {
-  return new Intl.NumberFormat("en", {
+  return new Intl.NumberFormat("en-NG", {
     style: "currency",
-    currency: "USD",
+    currency: "NGN",
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 0,
   }).format(value);
 }
 

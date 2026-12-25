@@ -22,7 +22,7 @@ const buttonVariants = cva(
         primary_outline:
           "hover:bg-[#6f01d0] focus:ring ring-offset-1 focus:ring-[#6f01d0] hover:text-white border-[#6f01d0] border text-[#6f01d0]",
         secondary:
-          "text-stone-600 hover:text-white border-2 border-stone-400 focus:bg-stone-400 focus:text-white hover:bg-stone-400 focus:ring-stone-400",
+          "text-stone-600 bg-white hover:text-white border-2 border-stone-400 focus:bg-stone-400 focus:text-white hover:bg-stone-400 focus:ring-stone-400",
         danger: "border border-red-500 bg-red-500 text-white",
         danger_outline:
           "hover:bg-red-400 focus:ring ring-offset-1 focus:ring-red-500 bg-red-50 hover:text-white border-red-500 border text-red-500",

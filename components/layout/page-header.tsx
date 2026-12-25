@@ -10,8 +10,10 @@ function PageHeader() {
       </ul>
 
       <div>
-        <p className="text-3xl font-bold">Shop All Products</p>
-        <p className="font-medium text-secondary-text">
+        <p className="text-2xl md:not-last-of-type:text-3xl font-bold">
+          Shop All Products
+        </p>
+        <p className="font-medium text-secondary-text text-sm md:text-base">
           Discover our wide range of products
         </p>
       </div>

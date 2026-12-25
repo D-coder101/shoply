@@ -1,6 +1,3 @@
-import Image from "next/image";
-import Link from "next/link";
-
 import ProductBannerCarousel from "@/components/home/product-banner-carousel";
 import Section from "@/components/layout/section";
 import { categories, products } from "@/lib/placeholder-data";

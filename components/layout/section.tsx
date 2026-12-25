@@ -12,7 +12,7 @@ function Section({ children, title }: ISection) {
     <section className="py-10 grid gap-5">
       {/* header */}
       <div className="flex items-center justify-between">
-        <p className="text-2xl font-bold">{title}</p>
+        <p className="text-xl md:text-2xl font-bold">{title}</p>
         <Link
           href="/shop"
           className="font-semibold hover:underline underline-offset-4 text-blue-600 hover:text-blue-800 group flex items-center gap-1"
