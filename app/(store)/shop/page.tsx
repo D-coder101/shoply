@@ -4,7 +4,6 @@ import MobileFilters from "@/components/mobile-filters";
 import ProductFilters from "@/components/product-filters";
 import SortBy from "@/components/sort-by";
 import { products } from "@/lib/placeholder-data";
-import { IoMenu } from "react-icons/io5";
 
 // interface PageProps {
 //   searchParams: Promise<Record<string, string | string[] | undefined>>;
@@ -39,7 +38,11 @@ function Page() {
 
   return (
     <section className="mx-auto max-w-7xl px-4 pt-5 space-y-10 pb-20">
-      <PageHeader />
+      <PageHeader
+        page="Shop"
+        title="Shop All Products"
+        description="Discover our wide range of products"
+      />
       <div className="grid grid-cols-1 gap-10 md:grid-cols-[17rem_1fr]">
         {/*filter */}
         <div className="top-0 md:sticky hidden md:block shadow-box rounded-xl bg-white">
@@ -49,7 +52,7 @@ function Page() {
         <div className="space-y-4">
           <div className="flex gap-2 justify-end">
             {/*mobile filters */}
-            <MobileFilters></MobileFilters>
+            <MobileFilters />
             <div className="flex-1 md:flex-none">
               {/*sort by */}
               {/* <Suspense 

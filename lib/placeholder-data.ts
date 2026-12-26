@@ -104,12 +104,12 @@ export const pageNavLinks = [
 ];
 
 export const categories = [
-  { name: "electronics", imgSrc: headphone2 },
-  { name: "fashion", imgSrc: shirt },
-  { name: "home & living", imgSrc: chair },
-  { name: "beauty", imgSrc: perfume },
-  { name: "sports", imgSrc: ball },
-  { name: "accessories", imgSrc: wristwatch },
+  { name: "electronics", imgSrc: headphone2, numProduct: 52 },
+  { name: "fashion", imgSrc: shirt, numProduct: 48 },
+  { name: "home & living", imgSrc: chair, numProduct: 36 },
+  { name: "beauty", imgSrc: perfume, numProduct: 24 },
+  { name: "sports", imgSrc: ball, numProduct: 20 },
+  { name: "accessories", imgSrc: wristwatch, numProduct: 18 },
 ];
 
 export const bannerData = [{ tag: "New season", imgSrc: bag }];

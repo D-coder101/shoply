@@ -4,7 +4,7 @@ import { IoClose, IoMenu } from "react-icons/io5";
 import ProductFilters from "./product-filters";
 import Button from "./button";
 
-function MobileFilters({ children }: { children?: React.ReactNode }) {
+function MobileFilters() {
   const [isOpen, setIsOpen] = useState(false);
 
   const closeFilter = useCallback(() => setIsOpen(false), []);
@@ -22,6 +22,7 @@ function MobileFilters({ children }: { children?: React.ReactNode }) {
     };
   }, [isOpen]);
 
+  //Effect to close mobile filter when "Enter" key is clicked
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -44,9 +45,7 @@ function MobileFilters({ children }: { children?: React.ReactNode }) {
       </button>
 
       {/* <SideNav isOpen={isOpen} onClose={closeSideNav} user={user} /> */}
-      {/* <div>{children}</div> */}
 
-      {/* Sidenav */}
       <div
         className={`fixed top-0 left-0 md:hidden overflow-y-scroll  h-screen w-screen z-30 bg-white transition-transform transform ${
           isOpen ? "translate-x-0" : "-translate-x-full"
@@ -59,6 +58,7 @@ function MobileFilters({ children }: { children?: React.ReactNode }) {
           </button>
         </div>
 
+        {/* filters */}
         <ProductFilters showHeader={false} />
 
         {/*reset and apply buttons */}

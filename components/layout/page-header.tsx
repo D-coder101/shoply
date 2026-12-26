@@ -1,20 +1,29 @@
+import Link from "next/link";
 import { IoIosArrowForward } from "react-icons/io";
 
-function PageHeader() {
+interface IPageHeader {
+  page: string;
+  title: string;
+  description: string;
+}
+
+function PageHeader({ page, title, description }: IPageHeader) {
   return (
     <div className="space-y-3">
       <ul className="flex items-center gap-1.5 font-medium text-secondary-text">
-        <li>Home</li>
+        <Link href={"/"} className="hover:text-primary/50">
+          Home
+        </Link>
         <IoIosArrowForward />
-        <li className=" text-primary">Shop</li>
+        <li className=" text-primary">{page}</li>
       </ul>
 
       <div>
         <p className="text-2xl md:not-last-of-type:text-3xl font-bold">
-          Shop All Products
+          {title}
         </p>
         <p className="font-medium text-secondary-text text-sm md:text-base">
-          Discover our wide range of products
+          {description}
         </p>
       </div>
     </div>

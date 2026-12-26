@@ -10,7 +10,7 @@ export default function Page() {
       {/*product banner carousel */}
       <ProductBannerCarousel />
       {/* shop by category */}
-      <Section title="Shop by Category">
+      <Section title="Shop by Category" linkPath="categories">
         <ul className="flex justify-between no-scrollbar overflow-x-scroll gap-5 md:gap-10 snap-x ">
           {categories.map((category, i) => (
             <CategoryCard category={category} key={i} />
@@ -18,7 +18,7 @@ export default function Page() {
         </ul>
       </Section>
       {/*best sellers */}
-      <Section title="Best sellers">
+      <Section title="Best sellers" linkPath="shop">
         <ul className="grid gap-5 md:gap-10 grid-cols-[repeat(auto-fit,minmax(150,1fr))] lg:grid-cols-[repeat(auto-fit,minmax(230,1fr))]">
           {products.slice(0, 4).map((product, i) => (
             <ProductCard product={product} key={i} />
