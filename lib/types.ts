@@ -1,3 +1,4 @@
+//Product
 export interface Product {
   id: string;
   slug: string;

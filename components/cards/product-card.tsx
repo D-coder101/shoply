@@ -9,6 +9,7 @@ import { useState } from "react";
 import { formatCurrency } from "@/lib/utils";
 import { MdAddShoppingCart } from "react-icons/md";
 import { FaStar } from "react-icons/fa6";
+import Link from "next/link";
 
 function ProductCard({
   product,
@@ -24,7 +25,7 @@ function ProductCard({
   const { image, name, price, rating, slug, reviewCount } = product;
 
   return (
-    <li className="grid grid-cols-1 grid-rows-[auto_1fr_auto] gap-3">
+    <li className="grid relative grid-cols-1 grid-rows-[auto_1fr_auto] gap-3">
       {/*image */}
       <div className="relative aspect-video w-full p-4 flex-center bg-gray-100 duration-300 rounded-2xl">
         <Image
@@ -37,22 +38,32 @@ function ProductCard({
         />
 
         {/*add to wishlist icon */}
-        <span
+        <button
+          type="button"
           onClick={handleLike}
-          className="cursor-pointer absolute right-2 top-2"
+          aria-label={`Add ${name} to wishlist`}
+          aria-pressed={isLiked}
+          className="absolute right-2 top-2 z-10 cursor-pointer"
         >
-          {!isLiked ? (
-            <VscHeart className="size-6 text-secondary-text" />
-          ) : (
+          {isLiked ? (
             <VscHeartFilled className="size-6 text-red-500" />
+          ) : (
+            <VscHeart className="size-6 text-secondary-text" />
           )}
-        </span>
+        </button>
       </div>
       {/*content */}
       <div className="space-y-1">
         <div>
           {/*name */}
-          <p className="font-medium line-clamp-1">{name}</p>
+          <p className="font-medium line-clamp-1">
+            <Link
+              href={`/products/${slug}`}
+              className="after:absolute after:inset-0 after:rounded-2xl focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-primary"
+            >
+              {name}
+            </Link>
+          </p>
           {/*price */}
           <p className="font-semibold text-lg">{formatCurrency(price)}</p>
         </div>
@@ -66,7 +77,7 @@ function ProductCard({
       </div>
       {/*add to cart btn*/}
       {showCartBtn && (
-        <Button className="w-full">
+        <Button className="w-full z-10">
           Add to Cart <MdAddShoppingCart size={20} />
         </Button>
       )}

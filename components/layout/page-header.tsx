@@ -3,11 +3,17 @@ import { IoIosArrowForward } from "react-icons/io";
 
 interface IPageHeader {
   page: string;
-  title: string;
-  description: string;
+  title?: string;
+  description?: string;
+  showOnlyLink?: boolean;
 }
 
-function PageHeader({ page, title, description }: IPageHeader) {
+function PageHeader({
+  page,
+  title,
+  description,
+  showOnlyLink = true,
+}: IPageHeader) {
   return (
     <div className="space-y-3">
       <ul className="flex items-center gap-1.5 font-medium text-secondary-text">
@@ -17,15 +23,16 @@ function PageHeader({ page, title, description }: IPageHeader) {
         <IoIosArrowForward />
         <li className=" text-primary">{page}</li>
       </ul>
-
-      <div>
-        <p className="text-2xl md:not-last-of-type:text-3xl font-bold">
-          {title}
-        </p>
-        <p className="font-medium text-secondary-text text-sm md:text-base">
-          {description}
-        </p>
-      </div>
+      {showOnlyLink && (
+        <div>
+          <p className="text-2xl md:not-last-of-type:text-3xl font-bold">
+            {title}
+          </p>
+          <p className="font-medium text-secondary-text text-sm md:text-base">
+            {description}
+          </p>
+        </div>
+      )}
     </div>
   );
 }

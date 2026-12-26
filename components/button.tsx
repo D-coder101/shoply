@@ -18,9 +18,9 @@ const buttonVariants = cva(
     variants: {
       variant: {
         primary:
-          "text-white bg-primary focus:bg-primary/80 hover:bg-primary/80 focus:ring-primary/80",
+          "text-white bg-primary focus:bg-primary/80 disabled:bg-primary/50 hover:bg-primary/80 focus:ring-primary/80",
         primary_outline:
-          "hover:bg-[#6f01d0] focus:ring ring-offset-1 focus:ring-[#6f01d0] hover:text-white border-[#6f01d0] border text-[#6f01d0]",
+          "hover:bg-primary ring-2 focus:bg-primary/80 focus:text-white focus:ring-primary/80 hover:text-white text-primary",
         secondary:
           "text-stone-600 bg-white hover:text-white border-2 border-stone-400 focus:bg-stone-400 focus:text-white hover:bg-stone-400 focus:ring-stone-400",
         danger: "border border-red-500 bg-red-500 text-white",

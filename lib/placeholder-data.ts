@@ -11,12 +11,39 @@ import shirt from "@/public/images/categories/shirt.png";
 import wristwatch from "@/public/images/categories/watch.png";
 import { FiFacebook, FiInstagram, FiYoutube } from "react-icons/fi";
 import { FaXTwitter } from "react-icons/fa6";
+import { TbTruckDelivery } from "react-icons/tb";
+import { IoMdStopwatch } from "react-icons/io";
+import { MdOutlinePayments } from "react-icons/md";
 
 export const socials = [
   { icon: FiFacebook, link: "/" },
   { icon: FiYoutube, link: "/" },
   { icon: FiInstagram, link: "/" },
   { icon: FaXTwitter, link: "/" },
+];
+
+export const tabs = [
+  { label: "description", value: "desc" },
+  { label: "specifications", value: "spec" },
+  { label: "reviews", value: "review" },
+];
+
+export const benefits = [
+  {
+    icon: TbTruckDelivery,
+    title: "Free Shipping",
+    text: "On orders over N100k",
+  },
+  {
+    icon: IoMdStopwatch,
+    title: "Easy Returns",
+    text: "Within 7 days",
+  },
+  {
+    icon: MdOutlinePayments,
+    title: "Secure Payment",
+    text: "100% secure",
+  },
 ];
 
 export const bannerSlidesData = [
