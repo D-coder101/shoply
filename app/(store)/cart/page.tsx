@@ -13,7 +13,7 @@ function Page() {
 
       <div className="grid grid-cols-1 lg:grid-cols-[70%_auto] gap-6">
         {/*cart items */}
-        <ul className="grid gap-4">
+        <ul className="flex flex-col gap-4">
           {Array.from({ length: 2 }, (_, i) => (
             <CartItem key={i} />
           ))}

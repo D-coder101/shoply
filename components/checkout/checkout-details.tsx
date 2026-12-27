@@ -64,7 +64,7 @@ function CheckoutDetails() {
         </ul>
       </div>
 
-      <Button to="/checkout" size={"sm"} className="group">
+      <Button to="/checkout/success" size={"sm"} className="group">
         Place Order
         <IoIosArrowRoundForward className="text-white size-8 group-hover:-translate-x-1 duration-300 ease-in-out" />
       </Button>

@@ -8,7 +8,7 @@ import airpod from "@/public/images/products/airpod.png";
 
 function CartItem() {
   return (
-    <li className="border border-border rounded-2xl p-4 flex gap-6">
+    <li className="border border-border rounded-2xl p-4 flex items-center gap-6">
       {/*product image */}
       <Link
         href={"/"}
