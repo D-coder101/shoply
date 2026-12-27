@@ -28,9 +28,11 @@ function PageHeader({
           <p className="text-2xl md:not-last-of-type:text-3xl font-bold">
             {title}
           </p>
-          <p className="font-medium text-secondary-text text-sm md:text-base">
-            {description}
-          </p>
+          {description && (
+            <p className="font-medium text-secondary-text text-sm md:text-base">
+              {description}
+            </p>
+          )}
         </div>
       )}
     </div>

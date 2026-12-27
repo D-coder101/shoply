@@ -31,9 +31,9 @@ function ProductBannerCarousel() {
                 <p>{text2}</p>
               </div>
 
-              <Button className="rounded-full w-fit" size={"md"}>
+              <Button className="rounded-full group w-fit" size={"md"}>
                 {btnText}
-                <IoIosArrowRoundForward className="text-white size-8" />
+                <IoIosArrowRoundForward className="text-white size-8 group-hover:-translate-x-1" />
               </Button>
             </div>
             {/*images */}
