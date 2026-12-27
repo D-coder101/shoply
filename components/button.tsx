@@ -1,5 +1,6 @@
 import cn from "@/lib/cn";
 import { cva, VariantProps } from "class-variance-authority";
+import Link from "next/link";
 import { ButtonHTMLAttributes } from "react";
 
 interface ButtonProps
@@ -7,6 +8,7 @@ interface ButtonProps
     ButtonHTMLAttributes<HTMLButtonElement>,
     VariantProps<typeof buttonVariants> {
   children: React.ReactNode;
+  to?: string;
 }
 
 //  text-stone-800
@@ -47,8 +49,19 @@ const Button = ({
   className,
   variant,
   size,
+  to,
   ...props
 }: ButtonProps) => {
+  if (to)
+    return (
+      <Link
+        href={to}
+        className={cn(buttonVariants({ variant, size, className }))}
+      >
+        {children}
+      </Link>
+    );
+
   return (
     <button
       className={cn(buttonVariants({ variant, size, className }))}
