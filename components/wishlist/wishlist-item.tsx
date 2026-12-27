@@ -4,7 +4,6 @@ import Link from "next/link";
 import airpod from "@/public/images/products/airpod.png";
 import { formatCurrency } from "@/lib/utils";
 import Button from "../button";
-import { IoIosArrowRoundForward } from "react-icons/io";
 import { VscHeartFilled } from "react-icons/vsc";
 
 function WishlistItem() {
@@ -18,7 +17,7 @@ function WishlistItem() {
         <Image src={airpod} alt="airpod" className="" />
       </Link>
 
-      <div className="flex-1 flex justify-between items-center">
+      <div className="flex-1 flex flex-col md:flex-row justify-between md:items-center">
         {/*section-1*/}
         <div className="md:space-y-1">
           {/*name */}
@@ -28,7 +27,7 @@ function WishlistItem() {
         </div>
 
         {/*section-1*/}
-        <div className="flex items-center gap-x-4">
+        <div className="flex items-center self-end md:self-auto gap-x-4">
           <VscHeartFilled className="size-6 text-red-500" />
           <Button size={"sm"} className="group">
             Add to Cart
