@@ -1,6 +1,6 @@
 "use client";
 
-import { benefits, tabs } from "@/lib/placeholder-data";
+import { benefits, productTabs } from "@/lib/placeholder-data";
 import { useState } from "react";
 import ProductDescription from "./product-description";
 import ProductSpecification from "./product-specification";
@@ -37,11 +37,11 @@ function ProductInformation() {
           );
         })}
       </ul>
-      {/*details tabs */}
+      {/*details Tabs */}
       <div>
         {/*details */}
         <ul className="flex justify-center md:justify-start font-semibold text-sm md:text-base lg:text-xl capitalize">
-          {tabs.map(({ label, value }) => (
+          {productTabs.map(({ label, value }) => (
             <li
               key={value}
               onClick={() => setCurrTab(value as tab)}

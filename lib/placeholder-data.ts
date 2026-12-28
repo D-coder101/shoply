@@ -22,7 +22,7 @@ export const socials = [
   { icon: FaXTwitter, link: "/" },
 ];
 
-export const tabs = [
+export const productTabs = [
   { label: "description", value: "desc" },
   { label: "specifications", value: "spec" },
   { label: "reviews", value: "review" },

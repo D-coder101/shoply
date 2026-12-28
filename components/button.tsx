@@ -15,7 +15,7 @@ interface ButtonProps
 // hover:bg-yellow-300 focus:bg-yellow-300
 
 const buttonVariants = cva(
-  "rounded-xl cursor-pointer font-semibold focus:ring-2 focus:ring-offset-2 inline-block tracking wide transition-colors focus:outline-none duration-300 ease-in-out disabled:cursor-not-allowed flex justify-center gap-x-2 items-center whitespace-nowrap",
+  "rounded-xl cursor-pointer h-fit font-semibold focus:ring-2 focus:ring-offset-2 tracking-wide transition-colors focus:outline-none duration-300 ease-in-out disabled:cursor-not-allowed flex justify-center gap-x-2 items-center whitespace-nowrap",
   {
     variants: {
       variant: {
