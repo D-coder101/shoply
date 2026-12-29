@@ -15,7 +15,7 @@ function HeaderActions() {
           10
         </span>
       </Link>
-      <Link href="/" className="hover:text-primary">
+      <Link href="/account/profile" className="hover:text-primary">
         <AiOutlineUser className="size-6" />
       </Link>
     </div>

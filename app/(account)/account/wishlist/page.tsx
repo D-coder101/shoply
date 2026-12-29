@@ -3,9 +3,8 @@ import WishlistItem from "@/components/wishlist/wishlist-item";
 
 function Page() {
   return (
-    <section className="mx-auto max-w-7xl px-4 pt-5 space-y-10 pb-20 min-h-screen">
+    <div className="space-y-6">
       <PageHeader
-        page="Wishlist"
         title="My Wishlist"
         description="Save items you love for later"
       />
@@ -23,7 +22,7 @@ function Page() {
           ))}
         </ul>
       </div>
-    </section>
+    </div>
   );
 }
 

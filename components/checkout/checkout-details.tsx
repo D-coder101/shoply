@@ -3,7 +3,7 @@ import { FaPlus } from "react-icons/fa6";
 import { IoIosArrowRoundForward } from "react-icons/io";
 
 import AddressCard from "../cards/address-card";
-import Button from "../button";
+import Button from "../button-old";
 import VisaLogo from "@/public/images/visa.png";
 import MasterLogo from "@/public/images/master.png";
 

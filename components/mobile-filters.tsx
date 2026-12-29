@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { IoClose, IoMenu } from "react-icons/io5";
 import ProductFilters from "./product-filters";
-import Button from "./button";
+import Button from "./button-old";
 
 function MobileFilters() {
   const [isOpen, setIsOpen] = useState(false);

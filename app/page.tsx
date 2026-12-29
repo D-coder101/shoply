@@ -9,6 +9,7 @@ export default function Page() {
     <section className="mx-auto max-w-7xl px-4 pt-5 pb-20">
       {/*product banner carousel */}
       <ProductBannerCarousel />
+
       {/* shop by category */}
       <Section title="Shop by Category" linkPath="categories">
         <ul className="flex justify-between no-scrollbar overflow-x-scroll gap-5 md:gap-10 snap-x ">

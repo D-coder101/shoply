@@ -1,7 +1,7 @@
 import airpod from "@/public/images/products/airpod.png";
 import shoe from "@/public/images/products/shoe.png";
 import Image from "next/image";
-import Button from "../button";
+import Button from "../button-old";
 import { formatCurrency } from "@/lib/utils";
 
 function OrderCard() {

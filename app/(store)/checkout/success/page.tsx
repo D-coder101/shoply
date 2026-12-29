@@ -1,7 +1,7 @@
 import { IoIosArrowRoundForward } from "react-icons/io";
 import { IoCheckmarkCircleOutline } from "react-icons/io5";
 
-import Button from "@/components/button";
+import Button from "@/components/button-old";
 
 function Page() {
   return (

@@ -1,6 +1,6 @@
 import { formatCurrency } from "@/lib/utils";
 import { FaStar } from "react-icons/fa6";
-import Button from "../button";
+import Button from "../button-old";
 import UpdateQuantityButton from "./update-quantity-btn";
 
 function ProductDetail() {

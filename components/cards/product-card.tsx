@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { VscHeart, VscHeartFilled } from "react-icons/vsc";
 
-import Button from "../button";
+import Button from "../button-old";
 import { Product } from "@/lib/types";
 import { useState } from "react";
 import { formatCurrency } from "@/lib/utils";

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 import airpod from "@/public/images/products/airpod.png";
 import { formatCurrency } from "@/lib/utils";
-import Button from "../button";
+import Button from "../button-old";
 import { VscHeartFilled } from "react-icons/vsc";
 
 function WishlistItem() {

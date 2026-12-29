@@ -3,7 +3,7 @@ import { IoIosArrowRoundForward } from "react-icons/io";
 
 import { bannerSlidesData } from "@/lib/placeholder-data";
 import Carousel from "./carousel";
-import Button from "../button";
+import Button from "../button-v1";
 
 function ProductBannerCarousel() {
   return (
@@ -33,7 +33,7 @@ function ProductBannerCarousel() {
 
               <Button className="rounded-full group w-fit" size={"md"}>
                 {btnText}
-                <IoIosArrowRoundForward className="text-white size-8 group-hover:-translate-x-1" />
+                <IoIosArrowRoundForward className="text-white size-8 duration-300 group-hover:-translate-x-1" />
               </Button>
             </div>
             {/*images */}

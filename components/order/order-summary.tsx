@@ -1,5 +1,5 @@
 import { formatCurrency } from "@/lib/utils";
-import Button from "../button";
+import Button from "../button-old";
 import { IoIosArrowRoundForward } from "react-icons/io";
 import Link from "next/link";
 

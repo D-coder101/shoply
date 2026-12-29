@@ -9,11 +9,20 @@ import chair from "@/public/images/categories/chair.png";
 import perfume from "@/public/images/categories/perfume.png";
 import shirt from "@/public/images/categories/shirt.png";
 import wristwatch from "@/public/images/categories/watch.png";
-import { FiFacebook, FiInstagram, FiYoutube } from "react-icons/fi";
+import {
+  FiFacebook,
+  FiHeart,
+  FiInstagram,
+  FiPackage,
+  FiYoutube,
+} from "react-icons/fi";
 import { FaXTwitter } from "react-icons/fa6";
 import { TbTruckDelivery } from "react-icons/tb";
 import { IoMdStopwatch } from "react-icons/io";
-import { MdOutlinePayments } from "react-icons/md";
+import { MdOutlinePayments, MdOutlineSettings } from "react-icons/md";
+import { AiOutlineUser } from "react-icons/ai";
+import { IoPersonOutline } from "react-icons/io5";
+import { LuMapPin } from "react-icons/lu";
 
 export const socials = [
   { icon: FiFacebook, link: "/" },
@@ -128,6 +137,39 @@ export const pageNavLinks = [
   { label: "deals", path: "/deals" },
   { label: "about", path: "/about" },
   { label: "contact", path: "/contact" },
+];
+
+export const accountNavlinks = [
+  {
+    name: "profile",
+    href: "/account/profile",
+    icon: IoPersonOutline,
+  },
+  {
+    name: "orders",
+    href: "/account/orders",
+    icon: FiPackage,
+  },
+  {
+    name: "wishlist",
+    href: "/account/wishlist",
+    icon: FiHeart,
+  },
+  {
+    name: "addresses",
+    href: "/account/addresses",
+    icon: LuMapPin,
+  },
+  {
+    name: "payment methods",
+    href: "/account/payment-methods",
+    icon: MdOutlinePayments,
+  },
+  {
+    name: "settings",
+    href: "/account/settings",
+    icon: MdOutlineSettings,
+  },
 ];
 
 export const categories = [
